@@ -1,3 +1,5 @@
+[LIVE LINK](https://coutdg-churnpredicition-1-app-ofalvh.streamlit.app/)
+
 # Customer Churn Prediction
 
 This project predicts whether a customer will churn using five account features. I compared logistic regression, XGBoost, and an RBF support vector machine in [the notebook](notebook.ipynb). The Streamlit app uses the fitted XGBoost pipeline to score one customer at a time.
